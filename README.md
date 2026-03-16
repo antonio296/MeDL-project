@@ -26,7 +26,7 @@ Per determinare se un segnale ricostruito è un'anomalia, il sistema valuta l'er
 * **KDE (Kernel Density Estimation)**: Stima della densità di probabilità degli errori per identificare gli outlier.
 * **KNN Density**: Rilevamento delle anomalie basato sulla distanza dei k-nearest neighbors.
 
-## Flusso di Lavoro del Notebook
+## Sequenza di Lavoro
 1. Data Loading & Pre-Processing: Caricamento, merging, e visualizzazione esplorativa dei segnali normali e anomali (con intervalli di confidenza). Splitting in Train, Val e Test set.
 
 2. Training: Cicli di addestramento personalizzati con ottimizzatori Adam/AdamW e tracking delle loss di training e validazione.
