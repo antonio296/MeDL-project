@@ -33,6 +33,6 @@ Per determinare se un segnale ricostruito è un'anomalia, il sistema valuta l'er
 
 3. Inferenza e Calcolo Metriche: Estrazione degli errori di ricostruzione e applicazione dei metodi KDE, KNN e Kapur. Generazione di Classification Report (Accuracy, Precision, Recall, F1-Score) e Matrici di Confusione.
 
-## Requisiti e Installazione
+## Requisiti
 ```bash
 pip install numpy pandas matplotlib seaborn scikit-learn torch tqdm
